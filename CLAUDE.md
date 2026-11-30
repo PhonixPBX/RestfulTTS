@@ -24,8 +24,9 @@ scripts/release.sh check vX.Y.Z      # tag, version files and CHANGELOG agree
   - `v*` tag: pushes `<version>` (+ `latest` for final releases) and creates the GitHub release
   - pull request: builds and tests only
 - Renovate (GitHub App, `renovate.json`) updates uv, GitHub Actions and the Containerfile base image every Monday.
-  Patch updates come as one grouped PR with GitHub's auto-merge (squash) turned on; minor and major updates stay
-  open for review. Python stays on 3.12. The base image is pinned (`python:3.12.N-slim`) so that Renovate can see
+  Patch updates (at least 3 days old) come as one grouped PR that Renovate itself merges (squash) once the checks
+  pass, unless someone else pushed to its branch (`platformAutomerge: false`); minor and major updates stay open
+  for review. Python stays on 3.12. The base image is pinned (`python:3.12.N-slim`) so that Renovate can see
   its patch releases.
 - The `main` ruleset requires the checks `lint-test`, `shell`, `vendor` (ci) and `image` (container) for PRs;
   repository admins may bypass it and push directly. A required check must run on every PR, so these workflows

@@ -4,6 +4,7 @@
   "schedule": ["* * * * 1"],
   "commitMessageAction": "bump",
   "automergeStrategy": "squash",
+  "platformAutomerge": false,
   "packageRules": [
     { "matchManagers": ["pep621"], "commitMessagePrefix": "deps:" },
     { "matchManagers": ["github-actions"], "commitMessagePrefix": "ci:" },
@@ -13,6 +14,7 @@
       "matchUpdateTypes": ["patch"],
       "groupName": "patch updates",
       "commitMessagePrefix": "deps:",
+      "minimumReleaseAge": "3 days",
       "automerge": true
     },
     {
