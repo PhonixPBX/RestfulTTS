@@ -10,7 +10,7 @@
     { "matchManagers": ["github-actions"], "commitMessagePrefix": "ci:" },
     { "matchManagers": ["dockerfile", "pyenv"], "commitMessagePrefix": "container:" },
     {
-      "description": "Patch updates come as one PR, merged by GitHub auto-merge once the required checks pass; minor and major updates stay open for review",
+      "description": "Patch updates come as one PR that Renovate merges once the checks pass and nobody else pushed to it; minor and major updates stay open for review",
       "matchUpdateTypes": ["patch"],
       "groupName": "patch updates",
       "commitMessagePrefix": "deps:",
