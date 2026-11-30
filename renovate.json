@@ -5,6 +5,11 @@
   "commitMessageAction": "bump",
   "automergeStrategy": "squash",
   "platformAutomerge": false,
+  "lockFileMaintenance": {
+    "enabled": true,
+    "commitMessagePrefix": "deps:",
+    "commitMessageAction": "lock file maintenance"
+  },
   "packageRules": [
     { "matchManagers": ["pep621"], "commitMessagePrefix": "deps:" },
     { "matchManagers": ["github-actions"], "commitMessagePrefix": "ci:" },
@@ -16,6 +21,12 @@
       "commitMessagePrefix": "deps:",
       "minimumReleaseAge": "3 days",
       "automerge": true
+    },
+    {
+      "description": "uv in CI, the Containerfile and the build backend moves together (after the patch rule, so it wins the group)",
+      "matchPackageNames": ["astral-sh/uv", "ghcr.io/astral-sh/uv", "uv_build"],
+      "groupName": "uv",
+      "commitMessagePrefix": "deps:"
     },
     {
       "description": "Python stays on 3.12 (requires-python, and the kokoro/misaki forks cap it at <3.14)",
