@@ -39,7 +39,7 @@ restfultts = "restfultts.__main__:main"
 [tool.uv.sources]
 # German G2P (misaki.de) only exists in these forks, see https://huggingface.co/Thorsten-Voice/Kokoro
 kokoro = { git = "https://github.com/semidark/kokoro.git", rev = "b96fef95e6a746495f92443fac7c688f90fc57fc" }
-misaki = { git = "https://github.com/semidark/misaki.git", rev = "6d252a2e02f3b030f22f56686f1a73786c16ffc8" }
+misaki = { git = "https://github.com/semidark/misaki.git", rev = "9cda9268309160120fffee216280a9ca83ac4644" }
 torch = { index = "pytorch-cpu" }
 en-core-web-sm = { url = "https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl" }
 

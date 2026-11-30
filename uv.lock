@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = "==3.12.*"
 resolution-markers = [
     "sys_platform != 'darwin'",
@@ -799,7 +799,7 @@ wheels = [
 [[package]]
 name = "misaki"
 version = "0.9.4"
-source = { git = "https://github.com/semidark/misaki.git?rev=6d252a2e02f3b030f22f56686f1a73786c16ffc8#6d252a2e02f3b030f22f56686f1a73786c16ffc8" }
+source = { git = "https://github.com/semidark/misaki.git?rev=9cda9268309160120fffee216280a9ca83ac4644#9cda9268309160120fffee216280a9ca83ac4644" }
 dependencies = [
     { name = "addict" },
     { name = "pip" },
@@ -1294,7 +1294,7 @@ requires-dist = [
     { name = "jinja2", specifier = ">=3.1" },
     { name = "kokoro", git = "https://github.com/semidark/kokoro.git?rev=b96fef95e6a746495f92443fac7c688f90fc57fc" },
     { name = "mcp", specifier = ">=1.9" },
-    { name = "misaki", extras = ["en", "de"], git = "https://github.com/semidark/misaki.git?rev=6d252a2e02f3b030f22f56686f1a73786c16ffc8" },
+    { name = "misaki", extras = ["en", "de"], git = "https://github.com/semidark/misaki.git?rev=9cda9268309160120fffee216280a9ca83ac4644" },
     { name = "mypy", marker = "extra == 'dev'", specifier = ">=1.13" },
     { name = "numpy", specifier = ">=1.26" },
     { name = "pydantic-settings", specifier = ">=2.6" },
