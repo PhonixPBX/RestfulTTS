@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   lint-test:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@v7
       - uses: astral-sh/setup-uv@v7
@@ -27,7 +27,7 @@ jobs:
         run: uv run pytest -q
 
   shell:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@v7
       - name: shellcheck
@@ -36,7 +36,7 @@ jobs:
           shellcheck -s sh -S warning scripts/*.sh
 
   vendor:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@v7
       - name: vendored front-end assets match vendor/VERSIONS
